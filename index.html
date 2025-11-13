@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Lançamento de Notas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Sistema de Lançamento de Notas</h1>
+
+    <div id="mensagem" class="escondida">Mensagem</div>
+
+    <table>
+        <tr>
+            <th>Nome do Aluno</th>
+            <th>Nota 1UP</th>
+            <th>Nota 2UP</th>
+            <th>Média</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>João</td>
+            <td><input type="number" id="nota1up" min="0" max="10" step="0.1"></td>
+            <td><input type="number" id="nota2up" min="0" max="10" step="0.1"></td>
+            <td id="media">-</td>
+            <td id="status">-</td>
+        </tr>
+    </table>
+
+    <button id="calculo" onclick="calcularMediaExibirStatus()">Calcular</button>
+    
+    <script src="./script.js" type="module"></script>
+</body>
+</html>

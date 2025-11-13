@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --bg-color: #f4f4f4;
+    --dark-blue: #161D6F;
+    --medium-blue: #0B2F9F;
+    --light-blue: #98DED9;
+    --light-gray: #c9c2c2;
+    --light-yellow: #E1D7B7;
+    --success: #14A44D;
+    --danger: #DC4C64;
+    --warning: #f7981b;
+    --margin-top: 20px;
+    --white: #fff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: var(--margin-top);
+}
+
+h1{
+    color: var(--medium-blue);
+}
+
+#mensagem{
+    margin-top: var(--margin-top);
+    padding: 10px;
+    border-radius: 5px;
+    width: 37%;
+    text-align: center;
+}
+
+.escondida{
+    display: none;
+}
+
+.success{
+    background-color: var(--success);
+    color: var(--white);
+}
+
+.warning{
+    background-color: var(--warning);
+    color: var(--white);
+}
+
+.error{
+    background-color: var(--danger);
+    color: var(--white);
+}
+
+table{
+    border: 1px solid var(--dark-blue);
+    margin-top: var(--margin-top);
+    border-collapse: collapse;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+    border: 1px solid var(--light-gray);
+}
+
+th{
+    background-color: var(--medium-blue);
+    color: var(--white);
+}
+
+input[type="number"]{
+    width: 100%;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid var(--light-gray);
+    border-radius: 5px;
+}
+
+button{
+    background-color: var(--medium-blue);
+    color: var(--white);
+    cursor: pointer;
+    margin-top: var(--margin-top);
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    width: 30%;
+}
+
+button:hover{
+    background-color: var(--dark-blue);
+}
+
